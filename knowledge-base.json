@@ -1,0 +1,83 @@
+{
+  "clients": [
+    {
+      "id": "client-001",
+      "name": "Itaú Unibanco",
+      "industry": "Banking",
+      "size": "Enterprise",
+      "country": "Brazil",
+      "city": "São Paulo",
+      "contacts": [
+        {
+          "name": "Roberto Silva",
+          "title": "CIO",
+          "email": "r.silva@itau.com.br",
+          "phone": "+55 11 3003-1234"
+        }
+      ],
+      "pain_points": ["network segmentation", "advanced threat detection", "compliance with LGPD and ISO 27001"],
+      "compliance_requirements": ["LGPD", "ISO 27001"],
+      "current_status": "Prospect",
+      "notes": "Prospect for Q3 2026. Currently using legacy firewalls.",
+      "last_updated": "2026-07-17"
+    },
+    {
+      "id": "client-002",
+      "name": "Banco do Brasil",
+      "industry": "Banking",
+      "size": "Enterprise",
+      "country": "Brazil",
+      "city": "Brasília",
+      "contacts": [
+        {
+          "name": "Ana Costa",
+          "title": "Chief Information Security Officer",
+          "email": "a.costa@bb.com.br",
+          "phone": "+55 61 3310-5000"
+        }
+      ],
+      "pain_points": ["threat detection", "compliance", "network security"],
+      "compliance_requirements": ["LGPD", "ISO 27001", "Central Bank regulations"],
+      "current_status": "Active",
+      "notes": "Enterprise banking client with multiple datacenters",
+      "last_updated": "2026-07-17"
+    }
+  ],
+  "partnerships": [
+    {
+      "id": "partnership-001",
+      "client_id": "client-002",
+      "vendor": "Fortinet",
+      "solution": "FortiGate 7000 series firewall + FortiAnalyzer",
+      "deal_date": "2026-01-15",
+      "deployment_date": "2026-01-15",
+      "deal_value_usd": 120000,
+      "deal_value_brl": 600000,
+      "status": "Implemented",
+      "technical_details": "Deployed in 3 datacenters, handles 50 Gbps traffic, reduces incident response time from 4 hours to 15 minutes",
+      "outcomes": "99.8% uptime, blocked 10,000+ threats in first 6 months",
+      "renewal_date": "2027-01-15",
+      "success_story": true,
+      "notes": "Fortinet solutions deployed across multiple datacenters",
+      "last_updated": "2026-07-17"
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-001",
+      "name": "Banco do Brasil Fortinet Implementation",
+      "client_id": "client-002",
+      "vendors": ["Fortinet"],
+      "start_date": "2026-01-15",
+      "end_date": "2026-06-30",
+      "status": "Completed",
+      "objectives": ["Deploy FortiGate firewall solutions", "Implement FortiAnalyzer for threat analysis"],
+      "outcomes": "99.8% uptime, blocked 10,000+ threats, reduced incident response time from 4 hours to 15 minutes",
+      "roi_metrics": "Reduced security incidents by 65%, improved threat detection speed by 94%, 12-month ROI: 320%",
+      "lessons_learned": "Multi-datacenter deployment requires careful orchestration; FortiAnalyzer integration critical for SOC efficiency",
+      "success_story": true,
+      "notes": "Successful enterprise deployment serving as reference case for other banking clients",
+      "last_updated": "2026-07-17"
+    }
+  ]
+}
